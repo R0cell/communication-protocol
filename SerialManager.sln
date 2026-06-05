@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.37131.7
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SerialManager", "SerialManager\SerialManager.vcxproj", "{27BA74CC-F6F3-477E-9579-7AE01A39EA62}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27BA74CC-F6F3-477E-9579-7AE01A39EA62}.Debug|x64.ActiveCfg = Debug|x64
+		{27BA74CC-F6F3-477E-9579-7AE01A39EA62}.Debug|x64.Build.0 = Debug|x64
+		{27BA74CC-F6F3-477E-9579-7AE01A39EA62}.Debug|x86.ActiveCfg = Debug|Win32
+		{27BA74CC-F6F3-477E-9579-7AE01A39EA62}.Debug|x86.Build.0 = Debug|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD1FF199-BBFC-488F-BD0F-66468BB1768A}
+	EndGlobalSection
+EndGlobal
